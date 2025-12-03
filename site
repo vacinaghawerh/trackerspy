@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TRACKERSPY – Proteção Invisível</title>
+
+  <style>
+    body {
+      margin: 0;
+      background: #0b0b0b;
+      font-family: "Poppins", sans-serif;
+      color: #fff;
+      overflow-x: hidden;
+    }
+
+    /* HEADER */
+    header {
+      text-align: center;
+      padding: 80px 20px;
+      background: linear-gradient(to bottom, #0b0b0b, #111);
+    }
+
+    h1 {
+      color: #ff7a00;
+      font-size: 3rem;
+      letter-spacing: 2px;
+      animation: fadeIn 1.2s ease;
+    }
+
+    .subtitle {
+      font-size: 1.2rem;
+      margin-top: 10px;
+      opacity: 0.8;
+      animation: fadeIn 1.5s ease;
+    }
+
+    /* SECTION FEATURES */
+    .features {
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      padding: 60px 20px;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      width: 260px;
+      background: rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      padding: 30px;
+      border-radius: 16px;
+      text-align: center;
+      transition: 0.3s;
+      animation: floatUp 1s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 0 15px rgba(255, 122, 0, 0.4);
+      border-color: #ff7a00;
+    }
+
+    .card-icon {
+      font-size: 40px;
+      margin-bottom: 15px;
+      color: #ff7a00;
+    }
+
+    /* CTA SECTION */
+    .cta {
+      text-align: center;
+      padding: 70px 20px;
+      background: #131313;
+    }
+
+    .cta h2 {
+      font-size: 2rem;
+      color: #ff7a00;
+      margin-bottom: 10px;
+      animation: fadeIn 1.2s ease;
+    }
+
+    .cta p {
+      max-width: 600px;
+      margin: auto;
+      opacity: 0.85;
+      font-size: 1.1rem;
+      animation: fadeIn 1.4s ease;
+    }
+
+    .cta-btn {
+      display: inline-block;
+      margin-top: 25px;
+      background: #25d366;
+      color: #000;
+      font-size: 1.3rem;
+      padding: 16px 40px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+      animation: fadeIn 1.6s ease;
+    }
+
+    .cta-btn:hover {
+      opacity: 0.8;
+      transform: scale(1.05);
+    }
+
+    /* FLOATING WHATSAPP BUTTON */
+    .whatsapp-float {
+      position: fixed;
+      bottom: 25px;
+      right: 25px;
+      background: #25d366;
+      width: 70px;
+      height: 70px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 0 15px rgba(0, 0, 0, 0.4);
+      animation: floatPulse 2s infinite ease-in-out;
+      transition: 0.3s;
+    }
+
+    .whatsapp-float img {
+      width: 40px;
+      height: 40px;
+    }
+
+    .whatsapp-float:hover {
+      transform: scale(1.1);
+    }
+
+    /* ANIMATIONS */
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes floatUp {
+      from { opacity: 0; transform: translateY(40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes floatPulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.08); }
+      100% { transform: scale(1); }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <h1>TRACKERSPY</h1>
+    <p class="subtitle">Proteção invisível. Segurança máxima.</p>
+    <p class="subtitle">Rastreie sem as vulnerabilidades do GPS convencional.</p>
+  </header>
+
+  <!-- FEATURES -->
+  <section class="features">
+    <div class="card">
+      <div class="card-icon">⚡</div>
+      <h3>Sinal Inteligente</h3>
+      <p>Discreto, seguro e indetectável.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-icon">🧭</div>
+      <h3>Rede Colaborativa</h3>
+      <p>Localização avançada sem falhas.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-icon">🚨</div>
+      <h3>Emergência Imediata</h3>
+      <p>Acionamento rápido em situações críticas.</p>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta">
+    <h2>Garanta a Segurança do Seu Patrimônio</h2>
+    <p>Pronto para elevar seu nível de proteção? Fale agora mesmo com um especialista e receba atendimento exclusivo.</p>
+    <a class="cta-btn" href="https://wa.me/1241091000" target="_blank">Falar no WhatsApp</a>
+  </section>
+
+  <!-- WHATSAPP BUTTON -->
+  <a class="whatsapp-float" href="https://wa.me/1241091000" target="_blank">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+  </a>
+
+</body>
+</html>
